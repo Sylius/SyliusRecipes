@@ -17,7 +17,7 @@
     "add-lines": [
         {
             "file": "config/packages/security.yaml",
-            "content": "        - { path: \"%sylius.security.shop_regex%/account/vendor/conversations/create\", role: ROLE_USER }\n        - { path: \"%sylius.security.shop_regex%/account/vendor/conversations\", role: ROLE_USER }\n        - { path: \"%sylius.security.shop_regex%/account/vendor/register\", role: ROLE_USER }\n        - { path: \"%sylius.security.shop_regex%/account/vendor\", role: ROLE_VENDOR }\n        - { path: \"%sylius.security.shop_regex%/account\", role: ROLE_USER }\n\n        - { path: \"%sylius.security.api_shop_account_vendor_regex%/register\", role: ROLE_USER }\n        - { path: \"%sylius.security.api_shop_account_vendor_regex%\", role: ROLE_VENDOR }",
+            "content": "        - { path: \"%sylius.security.shop_regex%/vendor/conversations/create\", role: ROLE_USER }\n        - { path: \"%sylius.security.shop_regex%/vendor/conversations\", role: ROLE_USER }\n        - { path: \"%sylius.security.shop_regex%/vendor/register\", role: ROLE_USER }\n        - { path: \"%sylius.security.shop_regex%/vendor(/|$)\", roles: VENDOR_PANEL_ACCESS }\n        - { path: \"%sylius.security.shop_regex%/account\", role: ROLE_USER }\n\n        - { path: \"%sylius.security.api_shop_account_vendor_regex%/register\", role: ROLE_USER }\n        - { path: \"%sylius.security.api_shop_account_vendor_regex%\", role: ROLE_VENDOR }",
             "position": "after_target",
             "target": "    access_control:",
             "warn_if_missing": true
